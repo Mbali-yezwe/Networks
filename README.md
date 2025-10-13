@@ -51,3 +51,28 @@ hybrid topology: combines two or more different network topologies to leverage t
 - Set PCs to **DHCP mode**.  
 - Confirm they receive IP addresses from the correct VLAN pool.  
 - Ping the default gateway to ensure network connectivity.
+
+## Part 2: Manual IP Reservation Configuration Notes
+
+## Objective
+To manually assign static IP addresses to all devices in the network without using DHCP.
+
+
+
+##  IP Address Plan
+
+| VLAN | Department| Gateway      | IPs                          | Subnet Mask |
+|------|-----------|--------------|------------------------------|---------------|
+| 10   | Students  | 192.168.10.1 | 192.168.10.2, 192.168.10.3   | 255.255.255.0 |
+| 20   | Staff     | 192.168.20.1 | 192.168.20.2 – 192.168.20.4  | 255.255.255.0 |
+| 30   | IT        | 192.168.30.1 | 192.168.30.2 – 192.168.30.10 | 255.255.255.0 |
+
+---
+
+## Configuration Steps
+
+1. Open each PC → Desktop → **IP Configuration**
+2. Select **Static**
+3. Enter the correct IP address, subnet mask, and gateway according to the table above.
+4. Save the configuration.
+

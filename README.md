@@ -41,7 +41,7 @@ hybrid topology: combines two or more different network topologies to leverage t
 4. Create subinterfaces on the router for each VLAN.  Each subinterface has a unique IP address that serves as the **gateway** for that VLAN.
 
 
-# DHCP Server Configuration Notes for dynamic ip adress allocation
+## DHCP Server Configuration Notes for dynamic ip adress allocation
 
 1. Connect the DHCP server to the IT VLAN.
 2. Configure DHCP Pools by creating a separate IP pool for each VLAN. Each pool should include network address and mask, default gateway, DNS server IP ,address range for         dynamic allocation.  
